@@ -1,0 +1,3 @@
+sQAh official website — Pipeline Pages
+Open index.html to preview. Upload index.html and assets/ to Cloudflare Pages Direct Upload (no build required). Connect sqah.online in Custom domains. No backend required.
+Pressure uses a typographic tile until official artwork is supplied. Community link opens Linktree where the channel is listed; replace with direct channel URL when available. Music buttons use official Ditto smart links. No embedded player or video because exact playable embed IDs were not confirmed. Booking form constructs a WhatsApp message locally; no data is stored. Verify social links and all external destinations before launch. Outdoor photo is supplied with map/date overlay; CSS cropping may partially hide it but source is unchanged.
